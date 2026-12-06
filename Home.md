@@ -1,60 +1,37 @@
-# CuriositiesMagazine Project HTML CSS
+# Curiosities Magazine
 
-[![Build](https://img.shields.io/github/actions/workflow/status/dawidolko/CuriositiesMagazine-Project-HTML-CSS/Build.yml?label=build&logo=github)](https://github.com/dawidolko/CuriositiesMagazine-Project-HTML-CSS/actions)
-[![License](https://img.shields.io/github/license/dawidolko/CuriositiesMagazine-Project-HTML-CSS)](https://github.com/dawidolko/CuriositiesMagazine-Project-HTML-CSS/blob/main/LICENSE)
-[![Stars](https://img.shields.io/github/stars/dawidolko/CuriositiesMagazine-Project-HTML-CSS?style=social)](https://github.com/dawidolko/CuriositiesMagazine-Project-HTML-CSS/stargazers)
+Curiosities Magazine is a responsive website template for a magazine that also sells products, built with HTML and CSS. It was made as a university project for an internet technologies course, under the rule of using only HTML and CSS for layout and interaction.
 
-## Overview
+**Live demo:** https://projekt1.dawidolko.pl
 
-A visually engaging online magazine featuring interesting facts, curiosities, and articles across various topics. Built with HTML5 and CSS3, this project showcases modern web design principles with a focus on typography, layout, and visual storytelling to create an immersive reading experience.
+## Features
 
-### Key Features
+- 15 content pages plus a 404 page: home, product listing, three product pages, three per-product checkout pages, a shared payment page, gallery, services, about, FAQ, contact and privacy
+- One stylesheet per page in `css/` (`styleIndex.css`, `styleGallery.css`, `stylePay.css` and so on)
+- Contact and payment forms that use built-in browser validation (`required`, `pattern`); they submit to `#thankyou` and send nothing
+- Schema.org JSON-LD blocks on most pages
+- A KSS style guide of the stylesheets in `kss/styleguide/`, generated with kss-node
+- Accessibility panel (text size, contrast, font, motion) on every page
 
-- 📰 **Magazine Layout** - Professional multi-column design
-- 📱 **Responsive Design** - Optimized for all screen sizes
-- 🎨 **Modern Typography** - Beautiful font combinations
-- 🖼️ **Image Galleries** - Visually rich content presentation
-- 📖 **Article Categories** - Organized content sections
-- 🎯 **Clean Navigation** - Easy content discovery
-- ⚡ **Fast Loading** - Optimized performance
-- 🌐 **Cross-browser Compatible** - Works on all modern browsers
+## Tech stack
 
-## Technology Stack
+- HTML5 and CSS3, self-hosted Roboto fonts
+- No package.json, no build tool and no dependencies
+- Two small scripts: the shared accessibility panel and `js/slider.js` on the home page
 
-- **HTML5** - Semantic markup structure
-- **CSS3** - Advanced styling and animations
-- **Flexbox/Grid** - Modern layout techniques
-- **Responsive Design** - Mobile-first approach
+The site is a set of flat HTML pages that link to each other, so there is no separate Architecture page.
 
-## Project Structure
+## Documentation
 
-```
-CuriositiesMagazine-Project-HTML-CSS/
-├── html/
-├── css/
-├── images/
-├── assets/
-└── README.md
-```
+- [README_POLISH.md](https://github.com/dawidolko/CuriositiesMagazine-Project-HTML-CSS/blob/main/README_POLISH.md) - the original Polish project description
+- [docs/Documentation.pdf](https://github.com/dawidolko/CuriositiesMagazine-Project-HTML-CSS/blob/main/docs/Documentation.pdf) - course documentation with validation, responsiveness and SEO notes
+- [kss/](https://github.com/dawidolko/CuriositiesMagazine-Project-HTML-CSS/tree/main/kss) - pages, stylesheets and the generated style guide
 
-## Quick Start
+Licence: MIT ([LICENSE](https://github.com/dawidolko/CuriositiesMagazine-Project-HTML-CSS/blob/main/LICENSE)).
 
-```bash
-# Clone repository
-git clone https://github.com/dawidolko/CuriositiesMagazine-Project-HTML-CSS.git
+## Pages
 
-# Navigate to project
-cd CuriositiesMagazine-Project-HTML-CSS
-
-# Open in browser
-open index.html
-```
-
-## Author
-
-**Dawid Olko**
-- GitHub: https://github.com/dawidolko
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
+- [[Getting Started|Getting-Started]]
+- [[Deployment]]
+- [[FAQ]]
+- [[Support]]
