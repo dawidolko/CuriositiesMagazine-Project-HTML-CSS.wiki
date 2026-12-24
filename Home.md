@@ -19,8 +19,6 @@ Curiosities Magazine is a responsive website template for a magazine that also s
 - No package.json, no build tool and no dependencies
 - Two small scripts: the shared accessibility panel and `js/slider.js` on the home page
 
-The site is a set of flat HTML pages that link to each other, so there is no separate Architecture page.
-
 ## Documentation
 
 - [README_POLISH.md](https://github.com/dawidolko/CuriositiesMagazine-Project-HTML-CSS/blob/main/README_POLISH.md) - the original Polish project description
@@ -32,6 +30,7 @@ Licence: MIT ([LICENSE](https://github.com/dawidolko/CuriositiesMagazine-Project
 ## Pages
 
 - [[Getting Started|Getting-Started]]
+- [[Architecture]]
 - [[Deployment]]
 - [[FAQ]]
 - [[Support]]
