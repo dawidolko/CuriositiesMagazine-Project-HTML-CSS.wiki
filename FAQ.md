@@ -1,8 +1,8 @@
 # FAQ
 
-### The README says "no JavaScript". Is that true?
+### Is there any JavaScript?
 
-The layout, menu and interactive states are CSS. Two scripts do exist: the accessibility panel (`/a11y/a11y-panel.js`) on every page, and [js/slider.js](https://github.com/dawidolko/CuriositiesMagazine-Project-HTML-CSS/blob/main/js/slider.js) on the home page, which moves to a slide anchor when a slider label is clicked. The JSON-LD blocks are data, not code.
+The layout, menu and interactive states are CSS. A few small scripts add to them: the accessibility panel (`/a11y/a11y-panel.js`), the support button and the install script on every content page, and [js/slider.js](https://github.com/dawidolko/CuriositiesMagazine-Project-HTML-CSS/blob/main/js/slider.js) on the home page, which moves to a slide anchor when a slider label is clicked. The JSON-LD blocks are data, not code.
 
 ### The accessibility panel does not appear when I open a page from disk.
 
@@ -18,7 +18,7 @@ No. Both use only browser validation (`required` and `pattern`, for example a ph
 
 ### How many pages are there?
 
-The README says sixteen. The repo has 15 content pages plus `404.html` (and a Google site verification file).
+There are 15 content pages plus `404.html` (and a Google site verification file).
 
 ### How do I deploy my own copy?
 

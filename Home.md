@@ -17,7 +17,7 @@ Curiosities Magazine is a responsive website template for a magazine that also s
 
 - HTML5 and CSS3, self-hosted Roboto fonts
 - No package.json, no build tool and no dependencies
-- Two small scripts: the shared accessibility panel and `js/slider.js` on the home page
+- Small scripts at the edge: the accessibility panel, the support button, the install script and `js/slider.js` on the home page
 
 ## Documentation
 
