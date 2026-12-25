@@ -1,5 +1,7 @@
 # Curiosities Magazine
 
+![Curiosities Magazine: a picture of the project above a band with its logo, its name and projekt1.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/CuriositiesMagazine-Project-HTML-CSS/images/banner.jpg)
+
 Curiosities Magazine is a responsive website template for a magazine that also sells products, built with HTML and CSS. It was made as a university project for an internet technologies course, under the rule of using only HTML and CSS for layout and interaction.
 
 **Live demo:** https://projekt1.dawidolko.pl
@@ -12,6 +14,10 @@ Curiosities Magazine is a responsive website template for a magazine that also s
 - Schema.org JSON-LD blocks on most pages
 - A KSS style guide of the stylesheets in `kss/styleguide/`, generated with kss-node
 - Accessibility panel (text size, contrast, font, motion) on every page
+
+![Title Page](https://raw.githubusercontent.com/dawidolko/CuriositiesMagazine-Project-HTML-CSS/main/img/description/photo2.webp)
+
+![First Section (Gallery)](https://raw.githubusercontent.com/dawidolko/CuriositiesMagazine-Project-HTML-CSS/main/img/description/photo5.webp)
 
 ## Tech stack
 
